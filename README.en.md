@@ -23,9 +23,9 @@ Guide (what it is, how it works, and how to get started): **https://inematds.git
 | Owners | Only IDs in `DONOS` can talk to the bot. An empty list means nobody; the bot only logs anyone who tries. |
 | The AI only reads | The first `claude -p` call is restricted to reading content in the `area/` folder (`Read(./**)`, including through symbolic links); outside it, only `df`, `ls`, `free`, and `uptime` are allowed. Keys, SSH, logins, and `.env` are denied. |
 | No machine settings inherited | The server’s `settings.json` permissions don’t apply to the bot, thanks to `--setting-sources "" --strict-mcp-config`. |
-| Proposal + “sim” (yes) | A request that changes something becomes a proposal with the exact commands and “Confirma? (sim/não)” (Confirm? (yes/no)). After “sim” (yes), **the bot runs them**, without a shell, using only `rm`, `rmdir`, `mv`, `cp`, `mkdir`, `touch`, `gzip`, `gunzip`, and `tar`, only inside `area/`, and only with options from the allowlist. Wildcards (`*`) are rejected. |
-| Refusal cancels | “sim” (yes), “sí” (yes), and “yes” confirm; “sim, não apaga” (yes, don’t delete), “sí, pero antes” (yes, but first), and “pode listar antes?” (can you list first?) do not. A pending request is valid for 10 minutes. |
-| In the owner’s language | The AI replies in the language you write in; only the fixed phrases (“Confirma? (sim/não)” (Confirm? (yes/no)), “Este bot é privado.” (This bot is private.)) stay in Portuguese. |
+| Proposal + “sim” (yes) | A request that changes something becomes a proposal with the exact commands and “Confirma? (sim/nêo)” (Confirm? (yes/no)). After “sim” (yes), **the bot runs them**, without a shell, using only `rm`, `rmdir`, `mv`, `cp`, `mkdir`, `touch`, `gzip`, `gunzip`, and `tar`, only inside `area/`, and only with options from the allowlist. Wildcards (`*`) are rejected. |
+| Refusal cancels | “sim” (yes), “sí” (yes), and “yes” confirm; “sim, nêo apaga” (yes, don’t delete), “sí, pero antes” (yes, but first), and “pode listar antes?” (can you list first?) do not. A pending request is valid for 10 minutes. |
+| In the owner’s language | The AI replies in the language you write in; only the fixed phrases (“Confirma? (sim/nêo)” (Confirm? (yes/no)), “Este bot é privado.” (This bot is private.)) stay in Portuguese. |
 | Auditing | Requests, proposals, confirmations, refusals, cancellations, expirations, and results are recorded in `auditoria.jsonl` (only the bot owner can read it). |
 
 ## Technical installation
@@ -79,7 +79,7 @@ Who does what: 🧠 you · ⚙️ script/service · 🤖 Claude Code (`claude -p
 | 7 | Send `/start` and find your ID in the log | `journalctl --user -u telegram-vps-remoto … \| grep recusado` | 🧠 |
 | 8 | Add your ID as an owner | `bash instalar.sh --dono <id>` | 🧠⚙️ |
 | 9 | Send a request through Telegram; the AI investigates and proposes a solution | (on Telegram) | 🧠🤖 |
-| 10 | Say “sim” (yes) or “não” (no); the bot runs the change and logs it | (on Telegram) | 🧠⚙️ |
+| 10 | Say “sim” (yes) or “nêo” (no); the bot runs the change and logs it | (on Telegram) | 🧠⚙️ |
 
 ## The proof
 

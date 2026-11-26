@@ -6,12 +6,12 @@
 #   bash instalar.sh --dono <id>     grava o seu ID do Telegram em DONOS e reinicia o bot
 #   bash instalar.sh --status        mostra se o bot está no ar e as últimas linhas do log
 #
-# Variáveis opcionais (para teste ou instalação diferente):
+# Variáveis opcionais (para teste ou instalaçêo diferente):
 #   DESTINO=~/kits/telegram-vps-remoto   pasta onde o bot fica
 #   UNIDADE=telegram-vps-remoto          nome do serviço systemd do usuário
 #   TELEGRAM_BOT_TOKEN=...               token (sem perguntar; útil em teste)
 #   TELEGRAM_API=http://127.0.0.1:8081   Telegram falso (só teste)
-#   PULAR_TESTES=1  SEM_SERVICO=1        pula a suíte das travas / não liga o serviço
+#   PULAR_TESTES=1  SEM_SERVICO=1        pula a suíte das travas / nêo liga o serviço
 #
 # Idempotente: rodar de novo atualiza o código e mantém o seu .env.
 set -euo pipefail
@@ -27,7 +27,7 @@ erro() { printf '  \033[31m✗\033[0m %s\n' "$*" >&2; exit 1; }
 passo(){ printf '\n\033[1m%s\033[0m\n' "$*"; }
 
 if [ "$(id -u)" = "0" ]; then
-  erro "Não rode como root. Crie um usuário comum (adduser), entre por SSH com ele e rode de novo."
+  erro "Nêo rode como root. Crie um usuário comum (adduser), entre por SSH com ele e rode de novo."
 fi
 
 servico() { systemctl --user "$@"; }
@@ -43,7 +43,7 @@ fi
 if [ "${1:-}" = "--dono" ]; then
   ID="${2:-}"
   [[ "$ID" =~ ^[0-9]+$ ]] || erro "Use: bash instalar.sh --dono <número>  (o número que aparece em 'recusado: from.id=')"
-  [ -f "$DESTINO/.env" ] || erro "Não achei $DESTINO/.env. Rode primeiro: bash instalar.sh"
+  [ -f "$DESTINO/.env" ] || erro "Nêo achei $DESTINO/.env. Rode primeiro: bash instalar.sh"
   ATUAL="$(grep -E '^DONOS=' "$DESTINO/.env" | cut -d= -f2- || true)"
   if [[ ",$ATUAL," == *",$ID,"* ]]; then ok "O ID $ID já está em DONOS."; else
     NOVO="${ATUAL:+$ATUAL,}$ID"
@@ -64,7 +64,7 @@ ok "Python $(python3 -c 'import platform;print(platform.python_version())')"
 command -v claude >/dev/null || erro "Falta o Claude Code. Instale (curl -fsSL https://claude.ai/install.sh | bash), rode 'claude', faça /login e rode este instalador de novo."
 RESP="$(timeout 120 claude -p "responda só: ok" --model haiku --no-session-persistence --setting-sources "" < /dev/null 2>&1 || true)"
 if echo "$RESP" | grep -qi "ok"; then ok "Claude Code logado ($(command -v claude))"
-else erro "O Claude Code não respondeu. Rode 'claude', faça /login com a conta da assinatura e tente de novo. Resposta: ${RESP:0:160}"; fi
+else erro "O Claude Code nêo respondeu. Rode 'claude', faça /login com a conta da assinatura e tente de novo. Resposta: ${RESP:0:160}"; fi
 
 passo "2/6 Copiando o bot para $DESTINO"
 mkdir -p "$DESTINO/testes" "$DESTINO/systemd" "$DESTINO/ferramentas"
@@ -83,12 +83,12 @@ if [ -f "$DESTINO/.env" ]; then
 else
   TOKEN="${TELEGRAM_BOT_TOKEN:-}"
   if [ -z "$TOKEN" ]; then
-    echo "  Cole o token que o @BotFather te deu (ele não aparece na tela) e aperte Enter:"
+    echo "  Cole o token que o @BotFather te deu (ele nêo aparece na tela) e aperte Enter:"
     read -r -s TOKEN; echo
   fi
-  [[ "$TOKEN" =~ ^[0-9]+:[A-Za-z0-9_-]+$ ]] || erro "Isso não parece um token do BotFather (formato 123456789:ABC…). Rode de novo."
+  [[ "$TOKEN" =~ ^[0-9]+:[A-Za-z0-9_-]+$ ]] || erro "Isso nêo parece um token do BotFather (formato 123456789:ABC…). Rode de novo."
   {
-    echo "# Telegram VPS remoto — não compartilhe este arquivo"
+    echo "# Telegram VPS remoto — nêo compartilhe este arquivo"
     echo "TELEGRAM_BOT_TOKEN=$TOKEN"
     echo "# IDs do Telegram que podem falar com o bot (vazio = ninguém). Use: bash instalar.sh --dono <id>"
     echo "DONOS="
@@ -107,7 +107,7 @@ if [ "${PULAR_TESTES:-0}" = "1" ]; then aviso "Pulados (PULAR_TESTES=1)"; else
     ok "$(grep -c '^PASSOU' "$DESTINO/testes/ultimo-resultado.txt") testes PASSOU — TUDO OK"
   else
     grep -E '^FALHOU' "$DESTINO/testes/ultimo-resultado.txt" | head -5 >&2 || true
-    erro "Alguma trava falhou. Veja $DESTINO/testes/ultimo-resultado.txt e não ligue o bot antes de resolver."
+    erro "Alguma trava falhou. Veja $DESTINO/testes/ultimo-resultado.txt e nêo ligue o bot antes de resolver."
   fi
 fi
 
@@ -120,7 +120,7 @@ if [ "${SEM_SERVICO:-0}" = "1" ]; then aviso "Pulado (SEM_SERVICO=1)"; else
   servico enable "$UNIDADE" >/dev/null 2>&1 || true
   servico restart "$UNIDADE"
   sleep 3
-  [ "$(servico is-active "$UNIDADE")" = "active" ] && ok "Serviço $UNIDADE no ar" || erro "O serviço não subiu: journalctl --user -u $UNIDADE -n 30"
+  [ "$(servico is-active "$UNIDADE")" = "active" ] && ok "Serviço $UNIDADE no ar" || erro "O serviço nêo subiu: journalctl --user -u $UNIDADE -n 30"
   if [ "$(loginctl show-user "$USER" -p Linger --value 2>/dev/null || echo no)" != "yes" ]; then
     aviso "Para o bot continuar no ar quando você sair do SSH, entre como root e rode uma vez:  loginctl enable-linger $USER"
   else ok "Linger ligado: o bot fica no ar depois que você sai do SSH"; fi

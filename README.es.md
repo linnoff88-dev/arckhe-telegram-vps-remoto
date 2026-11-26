@@ -23,9 +23,9 @@ Guía (qué es, cómo funciona y cómo empezar): **https://inematds.github.io/te
 | Propietarios | Solo los IDs de `DONOS` pueden hablar con el bot. Lista vacía = nadie; el bot solo registra quién lo intentó. |
 | La IA solo lee | 1.ª llamada de `claude -p` con la lectura de contenido restringida a la carpeta `area/` (`Read(./**)`, tampoco mediante enlaces simbólicos); fuera de ella, solo `df`, `ls`, `free`, `uptime`. Claves, SSH, inicios de sesión y `.env` denegados. |
 | Sin heredar permisos de la máquina | `--setting-sources "" --strict-mcp-config`: los permisos del `settings.json` del servidor no se aplican al bot. |
-| Propuesta + «sim» (sí) | Un pedido que cambia algo se convierte en una propuesta con los comandos exactos y «Confirma? (sim/não)» (¿Confirmas? [sí/no]). Después del «sim» (sí), **quien lo ejecuta es el bot**, sin shell, solo `rm`, `rmdir`, `mv`, `cp`, `mkdir`, `touch`, `gzip`, `gunzip`, `tar`, solo dentro de `area/` y solo con las opciones de la lista. Se rechazan los comodines (`*`). |
-| La negativa cancela | «sim» (sí), «sí» y «yes» confirman; «sim, não apaga» (sí, no lo borres), «sí, pero antes», «¿puedes listar antes?» no. El pedido pendiente dura 10 min. |
-| En el idioma del propietario | La IA responde en el idioma en que escribes; solo las frases fijas («Confirma? (sim/não)» [¿Confirmas? (sí/no)], «Este bot é privado.» [Este bot es privado.]) quedan en portugués. |
+| Propuesta + «sim» (sí) | Un pedido que cambia algo se convierte en una propuesta con los comandos exactos y «Confirma? (sim/nêo)» (¿Confirmas? [sí/no]). Después del «sim» (sí), **quien lo ejecuta es el bot**, sin shell, solo `rm`, `rmdir`, `mv`, `cp`, `mkdir`, `touch`, `gzip`, `gunzip`, `tar`, solo dentro de `area/` y solo con las opciones de la lista. Se rechazan los comodines (`*`). |
+| La negativa cancela | «sim» (sí), «sí» y «yes» confirman; «sim, nêo apaga» (sí, no lo borres), «sí, pero antes», «¿puedes listar antes?» no. El pedido pendiente dura 10 min. |
+| En el idioma del propietario | La IA responde en el idioma en que escribes; solo las frases fijas («Confirma? (sim/nêo)» [¿Confirmas? (sí/no)], «Este bot é privado.» [Este bot es privado.]) quedan en portugués. |
 | Auditoría | El pedido, la propuesta, el «sim» (sí), el rechazo, la cancelación, el vencimiento y el resultado se guardan en `auditoria.jsonl` (solo el propietario del bot puede leerlo). |
 
 ## Instalación técnica
@@ -79,7 +79,7 @@ Quién hace qué: 🧠 tú · ⚙️ script/servicio · 🤖 Claude Code (`claud
 | 7 | Enviar `/start` y encontrar tu ID en el registro | `journalctl --user -u telegram-vps-remoto … \| grep recusado` | 🧠 |
 | 8 | Registrar tu ID como propietario | `bash instalar.sh --dono <id>` | 🧠⚙️ |
 | 9 | Pedir algo por Telegram; la IA investiga y propone | (en Telegram) | 🧠🤖 |
-| 10 | Decir «sim» (sí) o «não» (no); el bot ejecuta y registra | (en Telegram) | 🧠⚙️ |
+| 10 | Decir «sim» (sí) o «nêo» (no); el bot ejecuta y registra | (en Telegram) | 🧠⚙️ |
 
 ## La prueba
 
