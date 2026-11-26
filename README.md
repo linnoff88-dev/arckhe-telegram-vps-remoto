@@ -6,7 +6,7 @@
 </div>
 
 
-[![Telegram VPS remoto](guia/assets/banner.jpg)](https://inematds.github.io/telegram-vps-remoto/guia/)
+[![Telegram VPS remoto](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -16,11 +16,11 @@
 
 ## ê°Å¸ââ Guia de uso
 
-Guia (o que êÂ©, como funciona e como comeêÂ§ar): **https://inematds.github.io/telegram-vps-remoto/guia/**
+Guia (o que êÂ©, como funciona e como comeêÂ§ar): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
-- Quer entender a ideia antes? **Conceito** (controle remoto e Jarvis): https://inematds.github.io/telegram-claude-jarvis/guia/
-- Quer montar o mesmo bot etapa por etapa, aprendendo cada trava? **Passo a passo**: https://inematds.github.io/telegram-vps-passo-a-passo/guia/
-- Quer o assistente com memêÂ³ria e cêÂ©rebro trocêÂ¡vel? **Jarvis na prêÂ¡tica**: https://inematds.github.io/jarvis-na-pratica/guia/
+- Quer entender a ideia antes? **Conceito** (controle remoto e Jarvis): https://linnoff88-dev.github.io/arckhe-/guia/
+- Quer montar o mesmo bot etapa por etapa, aprendendo cada trava? **Passo a passo**: https://linnoff88-dev.github.io/arckhe-/guia/
+- Quer o assistente com memêÂ³ria e cêÂ©rebro trocêÂ¡vel? **Jarvis na prêÂ¡tica**: https://linnoff88-dev.github.io/arckhe-/guia/
 
 ## As travas (no cêÂ³digo, nêÂ£o no pedido)
 
@@ -39,7 +39,7 @@ Guia (o que êÂ©, como funciona e como comeêÂ§ar): **https://inematds.g
 Na VPS, **como usuêÂ¡rio comum** (nêÂ£o root):
 
 ```bash
-git clone https://github.com/inematds/telegram-vps-remoto.git
+git clone https://github.com/linnoff88-dev/telegram-vps-remoto.git
 cd telegram-vps-remoto
 bash instalar.sh                      # pede o token sem mostrar, roda os 52 testes (2ê¢â¬â5 min), liga o serviêÂ§o
 # no Telegram: mande /start ao seu bot; ele diz "Este bot êÂ© privado."
@@ -96,7 +96,7 @@ Quem faz: ê°Å¸Â§Â  vocêÂª êÂ· ê¢Å¡â¢ê¯Â¸Â scrip
 
 ---
 
-Feito pelo [INEMA.CLUB](https://inema.club) ê¢â¬â grêÂ¡tis, direto na internet.
+Feito pelo [ARCKHÉ AI](https://ARCKHÉ AI) ê¢â¬â grêÂ¡tis, direto na internet.
 
 ---
 

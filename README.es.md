@@ -1,6 +1,6 @@
 # Telegram VPS remoto — kit listo
 
-[![Telegram VPS remoto](guia/assets/banner-es.jpg)](https://inematds.github.io/telegram-vps-remoto/guia/es/)
+[![Telegram VPS remoto](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ Es un kit listo para que administres tu VPS desde el celular: un bot de Telegram
 
 ## 📖 Guía de uso
 
-Guía (qué es, cómo funciona y cómo empezar): **https://inematds.github.io/telegram-vps-remoto/guia/es/**
+Guía (qué es, cómo funciona y cómo empezar): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
-- ¿Quieres entender la idea primero? **Concepto** (control remoto y Jarvis): https://inematds.github.io/telegram-claude-jarvis/guia/es/
-- ¿Quieres armar el mismo bot paso a paso, aprendiendo cada protección? **Paso a paso**: https://inematds.github.io/telegram-vps-passo-a-passo/guia/es/
-- ¿Quieres el asistente con memoria y cerebro intercambiable? **Jarvis en la práctica**: https://inematds.github.io/jarvis-na-pratica/guia/es/
+- ¿Quieres entender la idea primero? **Concepto** (control remoto y Jarvis): https://linnoff88-dev.github.io/arckhe-/guia/es/
+- ¿Quieres armar el mismo bot paso a paso, aprendiendo cada protección? **Paso a paso**: https://linnoff88-dev.github.io/arckhe-/guia/es/
+- ¿Quieres el asistente con memoria y cerebro intercambiable? **Jarvis en la práctica**: https://linnoff88-dev.github.io/arckhe-/guia/es/
 
 ## Las protecciones (en el código, no en el pedido)
 
@@ -33,7 +33,7 @@ Guía (qué es, cómo funciona y cómo empezar): **https://inematds.github.io/te
 En la VPS, **como usuario común** (no root):
 
 ```bash
-git clone https://github.com/inematds/telegram-vps-remoto.git
+git clone https://github.com/linnoff88-dev/telegram-vps-remoto.git
 cd telegram-vps-remoto
 bash instalar.sh                      # solicita el token sin mostrarlo, ejecuta las 52 pruebas (2–5 min), activa el servicio
 # en Telegram: envía /start a tu bot; dice "Este bot é privado."
@@ -90,4 +90,4 @@ Quién hace qué: 🧠 tú · ⚙️ script/servicio · 🤖 Claude Code (`claud
 
 ---
 
-Hecho por [INEMA.CLUB](https://inema.club) — gratis y directo en internet.
+Hecho por [ARCKHÉ AI](https://ARCKHÉ AI) — gratis y directo en internet.

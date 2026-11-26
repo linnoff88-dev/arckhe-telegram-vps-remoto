@@ -1,6 +1,6 @@
 # CLAUDE.md — telegram-vps-remoto (kit pronto)
 
-Bot de Telegram → `claude -p` pela assinatura numa VPS, com travas no código. Repo `inematds/telegram-vps-remoto`, autor de commit `inematds <inematds@gmail.com>`.
+Bot de Telegram → `claude -p` pela assinatura numa VPS, com travas no código. Repo `linnoff88-dev/telegram-vps-remoto`, autor de commit `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 ## Regras do projeto
 

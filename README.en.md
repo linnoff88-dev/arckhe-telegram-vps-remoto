@@ -1,6 +1,6 @@
 # Telegram VPS remoto — ready-to-use kit
 
-[![Telegram VPS remoto](guia/assets/banner-en.jpg)](https://inematds.github.io/telegram-vps-remoto/guia/en/)
+[![Telegram VPS remoto](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ This is a ready-to-use kit for managing your VPS from your phone: a Telegram bot
 
 ## 📖 User guide
 
-Guide (what it is, how it works, and how to get started): **https://inematds.github.io/telegram-vps-remoto/guia/en/**
+Guide (what it is, how it works, and how to get started): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
-- Want to understand the idea first? **Concept** (remote control and Jarvis): https://inematds.github.io/telegram-claude-jarvis/guia/en/
-- Want to build the same bot step by step and learn about each safeguard? **Step by step**: https://inematds.github.io/telegram-vps-passo-a-passo/guia/en/
-- Want an assistant with memory and a swappable brain? **Jarvis in practice**: https://inematds.github.io/jarvis-na-pratica/guia/en/
+- Want to understand the idea first? **Concept** (remote control and Jarvis): https://linnoff88-dev.github.io/arckhe-/guia/en/
+- Want to build the same bot step by step and learn about each safeguard? **Step by step**: https://linnoff88-dev.github.io/arckhe-/guia/en/
+- Want an assistant with memory and a swappable brain? **Jarvis in practice**: https://linnoff88-dev.github.io/arckhe-/guia/en/
 
 ## Safeguards (in the code, not in the request)
 
@@ -33,7 +33,7 @@ Guide (what it is, how it works, and how to get started): **https://inematds.git
 On the VPS, **as a regular user** (not root):
 
 ```bash
-git clone https://github.com/inematds/telegram-vps-remoto.git
+git clone https://github.com/linnoff88-dev/telegram-vps-remoto.git
 cd telegram-vps-remoto
 bash instalar.sh                      # asks for the token without displaying it, runs 52 tests (2–5 min), starts the service
 # on Telegram: send /start to your bot; it says "Este bot é privado."
@@ -89,4 +89,4 @@ Who does what: 🧠 you · ⚙️ script/service · 🤖 Claude Code (`claude -p
 
 ---
 
-Made by [INEMA.CLUB](https://inema.club) — free and open on the internet.
+Made by [ARCKHÉ AI](https://ARCKHÉ AI) — free and open on the internet.
