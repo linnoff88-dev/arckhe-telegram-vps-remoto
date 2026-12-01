@@ -1,46 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your VPS on your phone: AI reads, you say yes — Telegram VPS remoto</title>
 <meta name="description" content="Ready-to-use kit: a Telegram bot that passes your requests to Claude Code, through your subscription, on your VPS. Only you can talk to it, the AI only reads, and any change waits for your yes. 52 safety checks.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
-<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/es/">
+<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/">
 <meta property="og:title" content="Your VPS on your phone — AI reads, you say yes">
 <meta property="og:description" content="Ready-to-use kit: Telegram bot + Claude Code through your subscription, with safety checks built into the code.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-en.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/assets/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -62,7 +63,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -97,7 +98,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -131,10 +132,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -177,7 +178,7 @@
     <a class="sec opt" href="#prova">The proof</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/telegram-vps-remoto" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-telegram-vps-remoto" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -193,7 +194,7 @@
         <a class="btn ghost" href="#comecar">Getting started</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Telegram VPS remoto: your VPS on your phone, AI reads and you say yes"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Telegram VPS remoto: your VPS on your phone, AI reads and you say yes"></figure>
   </div>
 </header>
 
@@ -201,14 +202,14 @@
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In a nutshell</span>
   <p>It's a <strong>ready-to-use kit</strong> that lets you manage your <strong>VPS</strong> (a rented server on the internet that's always on) from your phone: a <strong>Telegram</strong> bot that passes your requests to <strong>Claude Code</strong> (Claude as a program that works inside the server), through the subscription you already pay for. Only you can talk to the bot, the AI only reads, and any change waits for your "yes." An installer does everything and runs 52 safety checks before starting the bot. Tested on Ubuntu 24.04 (the most widely used Linux server OS).</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Telegram VPS remoto: only you can talk, AI only reads files in the folder, proposes changes and asks Confirm, saying no cancels, everything is logged, tested on a VPS" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Telegram VPS remoto: only you can talk, AI only reads files in the folder, proposes changes and asks Confirm, saying no cancels, everything is logged, tested on a VPS" loading="lazy" style="width:100%;display:block"></figure>
   <div class="card" style="margin-top:22px;border-left:3px solid var(--fill)"><h3>✅ It's for you if…</h3><ul>
     <li>You have a <strong>Linux VPS</strong> (we tested on Ubuntu 24.04) and can access it through the terminal.</li>
     <li>You have a <strong>paid Claude plan</strong>. If Claude Code isn't on your VPS yet, the AI will help you install it.</li>
     <li>You have <strong>Telegram</strong> on your phone.</li>
   </ul>
   <p><strong>Do you log in to your VPS as root?</strong> Root is the server administrator, who can do anything. The bot doesn't run as root, by design: if something goes wrong, the damage is limited. The ready-to-use request below asks the AI to create a regular user for you, keep the bot running even after you log out, and set up Claude Code for that user. Afterward, you'll log in to the VPS directly as that user.</p>
-  <p><strong>Don't have a server yet, or want to understand the idea first?</strong> Start with the <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener">concept guide</a>. <strong>Want to learn how to build the same bot step by step?</strong> See the <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener">step-by-step guide</a>. This kit is the shortcut: the bot is ready to use.</p></div>
+  <p><strong>Don't have a server yet, or want to understand the idea first?</strong> Start with the <a href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/" target="_blank" rel="noopener">concept guide</a>. <strong>Want to learn how to build the same bot step by step?</strong> See the <a href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/" target="_blank" rel="noopener">step-by-step guide</a>. This kit is the shortcut: the bot is ready to use.</p></div>
 </div></section>
 
 <section id="explicado"><div class="wrap">
@@ -269,7 +270,7 @@
     <div class="card"><h3>3. Tell it you're the owner</h3><p>At the end, send /start to the bot. The AI will help you find your Telegram ID in the bot's log and save you as the owner. That's it: make requests from your phone.</p></div>
   </div>
   <div class="pedido" style="margin-top:20px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Read the project "Telegram VPS remoto" at https://github.com/linnoff88-dev/telegram-vps-remoto (the README explains the installation).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Read the project "Telegram VPS remoto" at https://github.com/linnoff88-dev/arckhe-telegram-vps-remoto (the README explains the installation).
 Then check this VPS and reply in simple English:
 1. Am I logged in as root or as a regular user? Do I have Python 3.10 or later?
 2. What's missing, and what's the plan for installing the kit?
@@ -280,7 +281,7 @@ After I run it, help me find my Telegram ID in the bot's log and save me as the 
     <button class="btn" id="copiarPedido" style="margin-top:10px">Copy the request</button>
   </div>
   <div class="card" style="margin-top:16px"><h3>🛠️ Technical and prefer to install it by hand?</h3><p>The commands, files, and tests are in the GitHub README.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-telegram-vps-remoto/blob/main/README.en.md#technical-installation" target="_blank" rel="noopener">View the technical installation</a></p></div>
-  <p class="mut" style="margin-top:16px">Want to go further? <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener">Jarvis na prática</a> shows an assistant with memory and a swappable brain (Claude, Codex, or OpenRouter), using the same idea of asking for your yes before deleting anything.</p>
+  <p class="mut" style="margin-top:16px">Want to go further? <a href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/" target="_blank" rel="noopener">Jarvis na prática</a> shows an assistant with memory and a swappable brain (Claude, Codex, or OpenRouter), using the same idea of asking for your yes before deleting anything.</p>
 </div></section>
 
 <section id="prova"><div class="wrap">
@@ -304,7 +305,7 @@ After I run it, help me find my Telegram ID in the bot's log and save me as the 
     <div class="card"><h3>What if someone finds my bot?</h3><p>It replies "Este bot é privado." (This bot is private.) to anyone who isn't an owner and logs the attempt. No one outside your list can make requests.</p></div>
     <div class="card"><h3>Can it change anything on the server?</h3><p>No. It reads and changes things only inside its working folder, and only after your "yes." It can only see the rest of the server from the outside (disk space, names). That means it can't work with, for example, system logs (files where programs record what they've done) unless you copy them into its folder.</p></div>
     <div class="card"><h3>Does it work on Windows or Mac?</h3><p>The kit is for Linux servers; we tested it on Ubuntu 24.04. You use your phone to talk to it.</p></div>
-    <div class="card"><h3>How is it different from the step-by-step guide?</h3><p>The <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener">step-by-step guide</a> teaches you to build the same bot one step at a time. This kit comes ready to use, with an installer.</p></div>
+    <div class="card"><h3>How is it different from the step-by-step guide?</h3><p>The <a href="https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/" target="_blank" rel="noopener">step-by-step guide</a> teaches you to build the same bot one step at a time. This kit comes ready to use, with an installer.</p></div>
   </div>
   <p class="sub" style="margin-top:22px;text-align:center"><strong>Free on ARCKHÉ AI, right on the internet.</strong> What would you ask your VPS from your phone first?</p>
 </div></section>
@@ -314,7 +315,7 @@ After I run it, help me find my Telegram ID in the bot's log and save me as the 
   <div class="wrap">
     <div class="pill">Telegram</div><div class="pill">Claude Code</div><div class="pill">Python 3</div>
     <p style="margin-top:18px">Telegram VPS remoto · free on ARCKHÉ AI, right on the internet ·
-      <a href="https://github.com/linnoff88-dev/telegram-vps-remoto">linnoff88-dev/telegram-vps-remoto</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-telegram-vps-remoto">linnoff88-dev/telegram-vps-remoto</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
