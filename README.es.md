@@ -90,4 +90,4 @@ Quién hace qué: 🧠 tú · ⚙️ script/servicio · 🤖 Claude Code (`claud
 
 ---
 
-Hecho por [ARCKHÉ AI](https://ARCKHÉ AI) — gratis y directo en internet.
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) — gratis y directo en internet.

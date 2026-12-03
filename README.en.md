@@ -89,4 +89,4 @@ Who does what: 🧠 you · ⚙️ script/service · 🤖 Claude Code (`claude -p
 
 ---
 
-Made by [ARCKHÉ AI](https://ARCKHÉ AI) — free and open on the internet.
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) — free and open on the internet.
