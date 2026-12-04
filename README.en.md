@@ -1,6 +1,6 @@
 # Telegram VPS remoto — ready-to-use kit
 
-[![Telegram VPS remoto](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/)
+[![Telegram VPS remoto](https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/)](https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
