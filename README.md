@@ -90,4 +90,4 @@ Quem faz: 🧠 você · ⚙️ script/serviço · 🤖 Claude Code (`claude -p`,
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto) — grátis, direto na internet.
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-telegram-vps-remoto/) — grátis, direto na internet.
